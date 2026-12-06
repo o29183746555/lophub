@@ -1,32 +1,44 @@
 # lophub
 Hướng dẫn tải và sử dụng LớpHub
 
-Bước 1: Truy cập liên kết GitHub
+Bước 1: Truy cập GitHub
 
 Mở liên kết repository GitHub của dự án LớpHub.
 
-Bước 2: Tải mã nguồn
+Bước 2: Mở tệp ZIP
 
-1. Nhấn nút Code màu xanh lá.
-2. Chọn Download ZIP.
-3. Chờ tệp ZIP được tải xuống.
+1. Tìm tệp ZIP của LớpHub trong danh sách tệp.
+2. Nhấn vào tên tệp ZIP để mở trang xem tệp.
+3. Trên trang này, bạn có thể thấy các mục Code và Blame.
 
-Bước 3: Giải nén
+Bước 3: Tải tệp ZIP
+
+Ở phía bên phải màn hình có ba nút:
+
+- Mũi tên hướng xuống (↓): Download raw file – tải tệp xuống.
+- Hai hình vuông chồng lên nhau: Copy raw file – sao chép nội dung.
+- Biểu tượng cây bút: Edit file – chỉnh sửa tệp.
+
+Nhấn nút mũi tên hướng xuống (↓) ở ngoài cùng bên phải để tải tệp ZIP.
+
+Không cần nhấn hai nút còn lại.
+
+Bước 4: Giải nén
 
 1. Mở thư mục Downloads.
-2. Nhấn chuột phải vào tệp ZIP vừa tải.
-3. Chọn Extract All… (Giải nén tất cả).
+2. Tìm tệp ZIP vừa tải xuống.
+3. Nhấp chuột phải vào tệp và chọn Extract All… (Giải nén tất cả).
 4. Mở thư mục vừa giải nén.
 
-Bước 4: Mở website
+Bước 5: Khởi chạy LớpHub
 
-Tìm tệp "index.html" và nhấp đúp để mở bằng trình duyệt web (Google Chrome, Microsoft Edge hoặc Firefox).
+Tìm tệp "index.html" bên trong thư mục đã giải nén và nhấp đúp để mở bằng Google Chrome, Microsoft Edge hoặc Firefox.
 
-Lưu ý:
+Lưu ý
 
 - Đây là phiên bản demo chạy trực tiếp trên trình duyệt.
-- Một số dữ liệu được lưu cục bộ trên thiết bị đang sử dụng.
-- Phiên bản hiện tại chưa có hệ thống máy chủ hoặc cơ sở dữ liệu dùng chung.
-- Vui lòng không nhập thông tin cá nhân thật của học sinh hoặc phụ huynh.
+- Dữ liệu được lưu cục bộ trên thiết bị.
+- Phiên bản hiện tại chưa có máy chủ hoặc cơ sở dữ liệu dùng chung.
+- Không nhập thông tin cá nhân thật của học sinh hoặc phụ huynh.
 
 Cảm ơn thầy đã dành thời gian trải nghiệm LớpHub!
